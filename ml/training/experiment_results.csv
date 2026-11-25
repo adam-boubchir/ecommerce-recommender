@@ -1,0 +1,7 @@
+model,rank,maxIter,regParam,alpha,precision_at_10,recall_at_10,catalog_coverage
+ALS_baseline,20,10,0.1,1.0,0.0028,0.0262,0.0033
+Popularity_baseline,,,,,0.0007,0.0063,0.00008
+ALS_V2,40,15,0.05,10.0,0.0052,0.0500,0.0091
+ALS_V3,20,10,0.1,10.0,0.0037,0.0347,0.0045
+Popularity_baseline_v2,,,,,0.0008,0.0070,0.0002
+ALS_V2_reevaluated,40,15,0.05,10.0,0.006,0.0573,0.0095
