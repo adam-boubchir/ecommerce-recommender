@@ -42,3 +42,67 @@ temp/
 .idea/
 .DS_Store
 Thumbs.db
+# Python environments
+.venv/
+.venv-*/
+venv/
+
+# Dagster local state
+.dagster_home/
+.tmp_dagster_home_*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+.tmp/
+temp/
+# WSL Python environment
+.venv_linux/
+
+# Feast generated data
+feast_repo/data/registry.db
+feast_repo/data/visitor_features_retailrocket.parquet/
+feast_repo/__pycache__/
+
+# Java dependencies
+jars/*.jar
+
+# Python cache
+**/__pycache__/
+*.pyc
+# Generated experiment outputs
+ml/training/*.log
+ml/training/experiment_results.csv
+
+# Feast runtime data
+feast_repo/data/
+feast_repo/__pycache__/
+
+# Python caches
+**/__pycache__/
+*.pyc
+
+# Local temporary reports
+reports/user_recommendation_coverage/
+
+# Generated experiment outputs
+ml/training/*.log
+ml/training/experiment_results.csv
+
+# Feast runtime data
+feast_repo/data/
+feast_repo/__pycache__/
+
+# Python caches
+**/__pycache__/
+*.pyc
+
+# Local temporary reports
+reports/user_recommendation_coverage/
